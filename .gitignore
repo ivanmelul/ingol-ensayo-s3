@@ -1,0 +1,17 @@
+# INGOL: what is generated is never a source (TP-09).
+generated/
+.ingol/generated/
+
+# The client's raw material and data: recordings, transcripts, spreadsheets
+# and sample data. Never in git; the proposal cites them by name.
+material/
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.webm
+*.mov
+
+# Local secrets.
+.env
+.env.*
